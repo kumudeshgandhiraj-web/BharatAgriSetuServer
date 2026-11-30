@@ -1,0 +1,1 @@
+const test=require('node:test');const assert=require('assert');test('server exists',()=>assert.ok(require('fs').existsSync('server.js')));
